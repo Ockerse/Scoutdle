@@ -24,6 +24,7 @@
         <div class="nav-buttons">
             <button class="nav-btn active" id="play-nav" onclick="showSection('game-view', this)">Play</button>
             <button class="nav-btn" onclick="showSection('archive-view', this)">Archive</button>
+            <button class="nav-btn" onclick="showSection('draft-view', this)">Draft</button>
             <button class="nav-btn" onclick="showSection('stats-view', this)">Stats</button>
             <a href="https://ko-fi.com/A4853SSA" target="_blank" class="kofi-btn">☕ Support</a>
         </div>
@@ -104,7 +105,13 @@
         </div>
     </div>
 
+    <div id="draft-view" class="view-section">
+        <h2 style="color: var(--green); font-size: 1.4rem;">Build an Anime Character</h2>
+        <div id="draft-root"></div>
+    </div>
+
     <script src="game.js"></script>
+    <script src="draft.js"></script>
 </body>
 
 </html>
